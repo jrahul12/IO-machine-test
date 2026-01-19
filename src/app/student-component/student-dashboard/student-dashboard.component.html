@@ -1,0 +1,17 @@
+<div class="container mt-3">
+    <div class="row">
+        <div class="col-md-6">
+            <app-student-form
+            [editStd]="editStd"
+            (emitAdd)="onAdd($event)"
+            (emiUpdate)="onUpdate($event)"
+            ></app-student-form>
+        </div>
+        <div class="col-md-6">
+            <app-student-card
+            (emitRemove)="onRemove($event)"
+            (emitEdit)="onEdit($event)"
+            [stdObj]="stdArr"></app-student-card>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,17 @@
+<div class="container mt-3">
+    <div class="row">
+        <div class="col-md-6 offset-3">
+            <app-product-form (emitAdd)="onAdd($event)" 
+            (emitUpdate)="onUpdate($event)"
+            [edit]="editObj"></app-product-form>
+        </div>
+    </div>
+</div>
+<div class="container-fluid mt-3">
+    <div class="row">
+        <div class="col-md-3 mb-3" *ngFor="let prod of prodArr">
+            <app-product-card [product]="prod" (emitRemove)="onRemove($event)"
+                (emitEdit)="onEdit($event)"></app-product-card>
+        </div>
+    </div>
+</div>
